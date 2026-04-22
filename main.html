@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Калькулятор</title>
+</head>
+<body>
+    <div class="title">
+        <h1>Кулькулятор</h1>
+    </div>
+    <div class="calculator-body">
+            <input class="calculator-monitor" id="display" disabled>
+        <div class="buttons">
+            <button class="but" id="one" onclick="add('1')">1</button>
+            <button class="but" id="two" onclick="add('2')">2</button>
+            <button class="but" id="three" onclick="add('3')">3</button>
+            <button class="but" id="plus" onclick="add('+')">+</button>
+            <br>
+            <button class="but" id="four" onclick="add('4')">4</button>
+            <button class="but" id="five" onclick="add('5')">5</button>
+            <button class="but" id="six" onclick="add('6')">6</button>
+            <button class="but" id="minus" onclick="add('-')">-</button>
+            <br>
+            <button class="but" id="seven" onclick="add('7')">7</button>
+            <button class="but" id="eit" onclick="add('8')">8</button>
+            <button class="but" id="nine" onclick="add('9')">9</button>
+            <button class="but" id="umnoj" onclick="add('*')">*</button>
+            <br>
+            <button class="but" id="NotButton">A</button>
+            <button class="but" id="zero" onclick="add('0')">0</button>
+            <button class="but" id="delite" onclick="add('/')">/</button>
+            <button class="but" id="result" onclick="calcResult()">=</button>
+            <br>
+            <button class="but" id="clear" onclick="clearDisplay()">C</button>
+            <button class="but" id="del" onclick="deliteSymbol()">←</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

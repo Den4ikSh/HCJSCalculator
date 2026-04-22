@@ -1,0 +1,90 @@
+@keyframes colors {
+    0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    transition-duration: 2s;
+    background: linear-gradient(-45deg, #f1caff, #ffb7d9, #abffe4, #fff3c3);
+    animation: colors 15s ease infinite;
+    background-size: 400% 400%;
+    perspective: 100px;
+    background-repeat: no-repeat;
+}
+
+.title {
+    transform: rotateX(0deg);
+    text-align: center;
+    color: #fff;
+    text-shadow: 0px 0px 20px #6c4a00;
+    margin: -10vmax auto;
+    background-image: linear-gradient(to bottom, rgb(255, 250, 236), rgb(255, 194, 97));
+    border: 1px solid rgb(8, 0, 117);
+    width: 26.5vmax;
+    height: 8.5vmin;
+    border-radius: 1vmax;
+    box-shadow: 0px 0px 8px #000;
+}
+
+.calculator-body {
+    margin: -30vmax auto;
+    background-image: linear-gradient(to bottom, rgb(110, 110, 255), rgb(50, 0, 143));
+    border: 1px solid rgb(8, 0, 117);
+    min-width: 26.5vmax;
+    min-height: 61.5vmin;
+    max-width: 30.5vmin;
+    max-height: 61.5vmin;
+    border-radius: 1vmax;
+    box-shadow: 0px 0px 8px #000;
+}
+
+.calculator-monitor {
+    background-image: linear-gradient(to bottom, #fff, #ccc);
+    border: 1px solid #000;
+    width: 23.5vmax;
+    height: 10vmin;
+    margin: 3vmin;
+    border-radius: 0.7vmax;
+    box-shadow: inset 0px 5px 8px #000;
+    font-size: 2vmax;
+    font-weight: 900;
+    text-align: right;
+    color: #444;
+}
+
+.buttons {
+    width: 47vmax;
+    margin-left: 2vmin;
+    margin-top: 1vmax;
+}
+
+.but {
+    display: inline-block;
+    background-image: linear-gradient(to bottom, rgb(242, 241, 255),rgb(114, 96, 150));
+    border-radius: 0.7vmax;
+    box-shadow: 0px 0px 10px #000;
+    font-size: 2vmax;
+    font-weight: 900;
+    min-width: 5vmax;
+    min-height: 4vmin;
+    margin: 0.5vmax;
+}
+
+#clear, #del {
+    min-width: 11.2vmax;
+}
+
+#NotButton {
+    visibility: hidden;
+}
+
+#plus, #minus, #umnoj, #delite, #result {
+    background-image: linear-gradient(to bottom, rgb(229, 226, 255),rgb(255, 161, 74));
+}
+
+#del, #clear {
+    background-image: linear-gradient(to bottom, rgb(233, 230, 255),rgb(255, 74, 74));
+}
